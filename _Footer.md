@@ -1,1 +1,1 @@
-[Home](home) | [Get Carlisle](adding-Carlisle-to-your-server) | [Commands](commands) | [Join our Discord](https://discord.carlisle-bot.com)| [Donate](https://patreon.com/qanazoga)
+[Home](home) | [Get Carlisle](adding-Carlisle-to-your-server) | [Commands](commands) | [Join our Discord](https://discord.carlisle-bot.com) | [Donate](https://patreon.com/qanazoga)
