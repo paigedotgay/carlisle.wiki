@@ -1,7 +1,5 @@
 Carlisle uses both Slash Commands (which you type in the same area you normally type messages), and Context Commands, which show if you right click a user or message and select Apps. The list of Slash Commands below note if they can be used from context menus.
 
-***
-
 # Ask
 /Ask queries WolframAlpha for information. It can answer general questions, such as definitions of words, conversion of measurements, etc.
 - This command is Ephemeral by default.  
