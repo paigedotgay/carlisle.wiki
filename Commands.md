@@ -1,5 +1,13 @@
 Carlisle uses both Slash Commands (which you type in the same area you normally type messages), and Context Commands, which show if you right click a user or message and select Apps. The list of Slash Commands below note if they can be used from context menus.
 
+## How to Use Commands
+To use a command, either type a slash (`/`) in the Discord message input, or click/tap the `+` button on the left side and select Use Slash Command.  
+![image](https://user-images.githubusercontent.com/19333607/184281655-dc9420fa-afd1-42d1-a4cf-d022fe131ed3.png)
+
+Some commands can be used if you right-click/hold a message or a user image.  
+![image](https://user-images.githubusercontent.com/19333607/184281726-1dcda70a-bfa9-447c-baff-f871b0ff3e6b.png)
+
+
 # Ask
 /Ask queries WolframAlpha for information. It can answer general questions, such as definitions of words, conversion of measurements, etc.
 - This command is Ephemeral by default.  
