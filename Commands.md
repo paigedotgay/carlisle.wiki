@@ -42,7 +42,7 @@ Some commands can be used if you right-click/hold a message or a user image.
 ![image](https://user-images.githubusercontent.com/19333607/184278239-b17d3e3b-6815-4619-9e03-9029c69bdccf.png)
 
 # Warframe
-/warframe fetches information from the Warframe API, currently only getting information about the Void Trader is supported
+/warframe fetches information from the Warframe API
 - This dynamically selects whether it will be ephemeral or not depending on response, but will allow you to override it.  
 ![image](https://user-images.githubusercontent.com/19333607/184278520-6594d64c-0af2-4ed4-bc16-c238ffcdfe17.png)
 
